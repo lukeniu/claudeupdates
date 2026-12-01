@@ -1,4 +1,19 @@
 {
-  "targetDate": "2026-11-29",
-  "candidates": []
+  "targetDate": "2026-12-01",
+  "candidates": [
+    {
+      "source": "Google AI",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+    },
+    {
+      "source": "AWS Machine Learning",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "publishedAt": "2026-11-30T18:55:54.000Z",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation."
+    }
+  ]
 }
