@@ -1,40 +1,33 @@
 {
-  "targetDate": "2026-12-22",
+  "targetDate": "2026-12-23",
   "candidates": [
     {
       "source": "AWS Machine Learning",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "publishedAt": "2026-12-21T19:58:28.000Z",
-      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock."
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "publishedAt": "2026-12-22T23:26:22.000Z",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required."
+    },
+    {
+      "source": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
       "source": "AWS Machine Learning",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "publishedAt": "2026-12-21T19:48:44.000Z",
-      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure."
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "publishedAt": "2026-12-22T19:38:45.000Z",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill."
     },
     {
       "source": "OpenAI",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
-      "source": "OpenAI",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-    },
-    {
-      "source": "Google AI",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
     }
   ]
 }
